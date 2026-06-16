@@ -10,3 +10,4 @@
 ## ⚔️ Knives
 
 * **[Blink Knife](https://github.com/Next21Team/EpicFunKnife/wiki/Blink-Knife)**
+* **[Slap Knife](https://github.com/Next21Team/EpicFunKnife/wiki/Slap-Knife)**
