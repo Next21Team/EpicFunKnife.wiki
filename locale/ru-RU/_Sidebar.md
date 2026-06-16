@@ -6,3 +6,7 @@
 ## 👨‍🏫 Основное
 
 * **[🏡 Главная](https://github.com/Next21Team/EpicFunKnife/wiki/Home-ru-RU)**
+
+## ⚔️ Ножи
+
+* **[Blink Knife](https://github.com/Next21Team/EpicFunKnife/wiki/Blink-Knife-ru-RU)**

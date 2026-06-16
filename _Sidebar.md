@@ -6,3 +6,7 @@
 ## 👨‍🏫 Base
 
 * **[🏡 Home](https://github.com/Next21Team/EpicFunKnife/wiki/Home)**
+
+## ⚔️ Knives
+
+* **[Blink Knife](https://github.com/Next21Team/EpicFunKnife/wiki/Blink-Knife)**
