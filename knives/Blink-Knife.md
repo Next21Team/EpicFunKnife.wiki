@@ -4,7 +4,7 @@
 
 Allows teleportation via portals to behind an enemy or ally at half the cooldown cost. If the teleport is successful, the player gains a speed boost for 1 second. Immediately after teleporting, the player can perform a quick knife attack (LMB). Teleports gifts to the player. Teleports allies behind the player if they are frozen, slowed, blinded, or have low health (the player can disable ally assistance).
 
-### E — Sprint
+### Hold E — Sprint
 
 Increases movement speed to 400. Does not work with grenades, in water, or while slowed. Sprint charge restores only while standing on the ground. Killing an enemy instantly restores 35% sprint charge.
 
