@@ -2,7 +2,7 @@
 
 ## Main ability <img src="https://raw.githubusercontent.com/wiki/Next21Team/EpicFunKnife/images/knives/blink.png" width="256" align="right" style="margin-left: 20px;" />
 
-Allows teleportation via portals to behind an enemy or ally at half the cooldown cost. If the teleport is successful, the player gains a speed boost for 1 second. Immediately after teleporting, the player can perform a quick knife attack (LMB). Teleports gifts to the player. Teleports allies behind the player if they are frozen, slowed, blinded, or have low health (the player can disable ally assistance).
+Allows teleportation via portals to behind an enemy or teammate at half the cooldown cost. If the teleport is successful, the player gains a speed boost for 1 second. Immediately after teleporting, the player can perform a quick knife attack (`LMB`). Teleports gifts to the player. Teleports allies behind the player if they are frozen, slowed, blinded, or have low health (the player can disable teammate assistance).
 
 ### Hold E — Sprint
 
