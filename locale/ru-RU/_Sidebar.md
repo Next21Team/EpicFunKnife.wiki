@@ -6,6 +6,7 @@
 ## 👨‍🏫 Основное
 
 * **[🏡 Главная](https://github.com/Next21Team/EpicFunKnife/wiki/Home-ru-RU)**
+* **[📦 Предметы](https://github.com/Next21Team/EpicFunKnife/wiki/Items-ru-RU)**
 
 ## ⚔️ Ножи
 

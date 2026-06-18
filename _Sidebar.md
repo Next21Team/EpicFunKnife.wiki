@@ -6,6 +6,7 @@
 ## 👨‍🏫 Base
 
 * **[🏡 Home](https://github.com/Next21Team/EpicFunKnife/wiki/Home)**
+* **[📦 Items](https://github.com/Next21Team/EpicFunKnife/wiki/Items)**
 
 ## ⚔️ Knives
 
