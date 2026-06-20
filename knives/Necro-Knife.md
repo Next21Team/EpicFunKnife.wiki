@@ -5,6 +5,7 @@
 Awakens zombies at a designated point, fighting on your team's side. The undead have 40 HP each and deal 20–30 damage. Upon the player's death, all zombies instantly die. They can multiply by dealing damage to enemies and upgrade (+10 HP, +10 damage, and a ranged attack [20 damage] or +50 HP if an upgrade is already present) by consuming human corpses. Maximum of 5 zombies per team.
 
 The undead army can be commanded:
+
 * **R + E** — order to take positions around the designated point.
 * **R + LMB** — order to move to the designated point or chase an enemy.
 * **R + RMB** — order to follow the player.

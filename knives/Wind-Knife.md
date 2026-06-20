@@ -5,6 +5,7 @@
 Imbues a targeted player with an atmospheric air shroud for 16 seconds. Effects are positive for teammates and negative for enemies.
 
 **Positive effects for teammates:**
+
 * Maintains speed when taking damage;
 * Reduces the effectiveness of slowing abilities (except for Creepy Knife's web);
 * Provides resistance to displacement abilities (Leap Knife's pull, telekinesis);
@@ -14,6 +15,7 @@ Imbues a targeted player with an atmospheric air shroud for 16 seconds. Effects 
 * Increases Frost Knife's icicle speed.
 
 **Negative effects for enemies:**
+
 * Increases the effectiveness of slowing abilities (except for Creepy Knife's web);
 * Increases gravity;
 * Reduces grenade throw power.
