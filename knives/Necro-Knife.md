@@ -2,7 +2,7 @@
 
 ## Main ability <img src="https://raw.githubusercontent.com/wiki/Next21Team/EpicFunKnife/images/knives/necro.png" width="256" align="right" style="margin-left: 20px;" />
 
-Awakens zombies at a designated point, fighting on your team's side. The undead have 40 HP each and deal 20–30 damage. Upon the player's death, all zombies instantly die. They can multiply by dealing damage to enemies and upgrade (+10 HP, +10 damage, and a ranged attack [20 damage] or +50 HP if an upgrade is already present) by consuming human corpses. Maximum of 5 zombies per team.
+Awakens zombies at a designated point, fighting on your team's side. The undead have 40 HP each and deal 20–30 damage. Upon the player's death, all zombies instantly die. They can multiply by dealing damage to enemies and upgrade (+10 HP, +10 damage, and a ranged attack [20 damage] or +50 HP if an upgrade is already present) by consuming human corpses. Maximum of 4 zombies per team.
 
 The undead army can be commanded:
 
@@ -27,4 +27,4 @@ Zooms the camera view in or out.
 | **Health** | 85 |
 | **Movement speed** | 240 |
 | **Ability range** | 120 — 3000 |
-| **Main ability recharge** | 20 sec |
+| **Main ability recharge** | 25 sec |
