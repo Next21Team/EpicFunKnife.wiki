@@ -18,7 +18,8 @@ Imbues a targeted player with an atmospheric air shroud for 16 seconds. Effects 
 
 * Increases the effectiveness of slowing abilities (except for Creepy Knife's web);
 * Increases gravity;
-* Reduces grenade throw power.
+* Reduces grenade throw power;
+* Reduces the range of Frost Knife's icicles.
 
 ### E — Tornado
 
