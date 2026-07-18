@@ -2,7 +2,13 @@
 
 ## Main ability <img src="https://raw.githubusercontent.com/wiki/Next21Team/EpicFunKnife/images/knives/acidtrap.png" width="256" align="right" style="margin-left: 20px;" />
 
-Places an invisible acid trap. An enemy who enters the trap's radius (40 units) is sharply slowed by the snare. After 2.2 seconds, an acid explosion occurs, dealing 20–30 damage within a 150 radius. Damage is reduced by 10% with each new trap placed, but cannot go below 12.
+Places an invisible acid trap with an activation radius of 40 units. The trap has three modes:
+
+* **Binding** - sharply slows down all enemies within a 150-unit radius for 3 seconds.
+* **Active** - explodes after a 0.8-second delay (each new Active trap placed increases the delay by 0.1 seconds) within a 150-unit radius, dealing 25 damage.
+* **Tactical** - explodes only when the Detonate ability is used.
+
+Mode switching is performed by pressing `T`.
 
 ### Hold E — Wall Run
 
@@ -14,7 +20,7 @@ Fires an acid spit along an arcing trajectory. Deals 15–25 damage on hit. Hold
 
 ### F — Detonate
 
-Instantly detonates an inactive trap at the crosshair or the nearest one.
+Instantly detonates the tactical trap at the crosshair or the nearest one. The trap can only be detonated 1.8 seconds after being placed.
 
 ## Stats
 
