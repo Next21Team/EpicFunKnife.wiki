@@ -30,5 +30,5 @@ Changes the trajectory of the flying energy sphere toward the crosshair with a 3
 | **Movement speed** | 270 |
 | **Ability range** | 75 — 400 |
 | **Main ability recharge** | 16 sec |
-| **Power Release recharge** | 13 sec |
-| **Power Punch recharge** | 4 sec |
+| **Power Release recharge** | 4 sec |
+| **Power Punch recharge** | 13 sec |
