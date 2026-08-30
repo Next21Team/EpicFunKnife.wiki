@@ -18,7 +18,7 @@ Creates an ice clone at the player's location. Upon contact with an enemy, the c
 
 **Enhancement**
 
-Along with the Ice Clone ability, applies the properties of the ice clone to the player for 5 seconds. In this mode, a knife attack on a player results in freezing the enemy. The enhancement is then consumed. If the clone's lifespan expires, an icicle flies out from it in the direction of the player's crosshair.
+Along with the Ice Clone ability, applies the properties of the ice clone to the player for 5 seconds. In this mode, a knife attack on a player results in freezing the enemy. The enhancement is then consumed. Upon contact of the clone with an enemy, the freezing effect deals additional damage. If the clone's lifespan expires, an icicle flies out from it in the direction of the player's crosshair.
 
 ### Critical strike
 
