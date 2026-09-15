@@ -18,6 +18,7 @@ Telekinesis strike dealing 15 damage. Does not require reloading, but imposes a 
 
 * Fall damage is reduced by 9 times.
 * While striking an enemy, nearby players receive 1/3 of the damage dealt (up to a maximum of 45).
+* Dealing and taking damage charges up the main ability.
 
 ## Stats
 
