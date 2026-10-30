@@ -12,7 +12,7 @@ Mode switching is performed by pressing `T`.
 
 ### Hold E — Wall Run
 
-Allows running along walls/ceilings. The ability charges faster if the player is standing still. Does not work while slowed.
+Allows running along walls/ceilings. The ability charges faster if the player is standing still. Does not work while slowed. Killing an enemy instantly restores 15% ability charge.
 
 ### Hold R — Acid Spit
 
@@ -27,7 +27,7 @@ Instantly detonates the tactical trap at the crosshair or the nearest one. The t
 | Attribute | Value |
 | :--- | :--- |
 | **Health** | 80 |
-| **Movement speed** | 260 |
+| **Movement speed** | 250 |
 | **Addition damage** | 5 - 10 |
 | **Main ability recharge** | 16 sec |
 | **Acid Spit recharge** | 13 sec |
